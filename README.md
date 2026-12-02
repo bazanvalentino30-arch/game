@@ -16,6 +16,12 @@ Para conectarlo, una persona adulta responsable debe iniciar sesión en Cloudfla
 
 Cloudflare asignará un subdominio `*.pages.dev` al proyecto al completar el primer despliegue. Se puede intentar usar `sexandcity` como nombre del proyecto, pero su disponibilidad se confirma recién al crearlo.
 
+## Archivos de publicación
+
+- `_headers`: cabeceras HTTP básicas de seguridad y caché para el favicon.
+- `404.html`: página de error personalizada.
+- `robots.txt`: permite que los buscadores rastreen el sitio.
+
 ## Estado del proyecto
 
 El videojuego está en desarrollo. Los precios y las ediciones mostrados son referencias sujetas a cambios. La página no procesa pagos ni solicita datos financieros; las compras no están habilitadas.
